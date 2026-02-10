@@ -62,7 +62,7 @@ I'm a passionate developer who loves building innovative solutions and contribut
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Saifrazaa)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saifrazaa@example.com)
+<!-- Add your email here: [![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com) -->
 
 </div>
 
